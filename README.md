@@ -14,10 +14,7 @@
 - Exploring new technologies and practical projects.
 
 ## 🛠️ Skills & Tools
-- AutoCAD
 - QGIS
-- STAAD.Pro
-- MS Excel
 - Surveying & Geomatics
 - Quantity Estimation
 
