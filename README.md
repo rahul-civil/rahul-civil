@@ -8,10 +8,11 @@
 📍 India
 
 ## 👨‍💻 About Me
-- I am a 3rd-year Civil Engineering student.
-- Interested in Structural Engineering and Construction.
-- Learning engineering software and digital tools.
-- Exploring new technologies and practical projects.
+- I am a 3rd-year B.Tech Civil Engineering student.
+- Interested in Structural Engineering and Construction Technology.
+- Exploring GIS, Surveying and Civil Engineering applications.
+- Learning new technologies through academic and practical projects.
+- Passionate about developing practical engineering skills.
 
 ## 🛠️ Skills & Tools
 - QGIS
