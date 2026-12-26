@@ -48,10 +48,11 @@ Currently in 3rd Year
 
 ## 🛠️ Skills & Tools
 
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
-![Revit](https://img.shields.io/badge/Revit-186BBA?style=for-the-badge&logo=autodesk&logoColor=white)
-![STAAD.Pro](https://img.shields.io/badge/STAAD.Pro-00599C?style=for-the-badge)
+- QGIS (Basic)
+- MS Excel (Basic)
+- Surveying & Geomatics
+- Quantity Estimation
+- Civil Engineering Fundamentals
 
 ## 📊 GitHub Stats
 
