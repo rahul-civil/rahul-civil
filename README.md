@@ -39,7 +39,9 @@ Currently in 3rd Year
 - Working on practical civil engineering assignments.
 - Exploring surveying and construction techniques.
 ## 📫 Connect With Me
+
 - GitHub: https://github.com/rahul-civil
+- Location: India
 
 ---
 ⭐ Thanks for visiting my profile!
