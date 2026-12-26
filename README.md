@@ -37,6 +37,23 @@ Currently in 3rd Year
 ---
 ⭐ Thanks for visiting my profile!
 
+## 🛠️ Skills & Tools
+
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+![Revit](https://img.shields.io/badge/Revit-186BBA?style=for-the-badge&logo=autodesk&logoColor=white)
+![STAAD.Pro](https://img.shields.io/badge/STAAD.Pro-00599C?style=for-the-badge)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahul-civil&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahul-civil&layout=compact&theme=tokyonight)
+
+---
+⭐ Thanks for visiting my profile!
+
+
 
 <!--
 **rahul-civil/rahul-civil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
