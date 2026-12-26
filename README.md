@@ -25,7 +25,6 @@ Rajkiya Engineering College, Ambedkar Nagar
 Currently in 3rd Year
 
 ## 🚀 Projects
-## 🚀 Projects
 
 ### 1. GIS Mapping using QGIS
 - Exploring GIS tools and geographical mapping.
