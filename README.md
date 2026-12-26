@@ -25,10 +25,19 @@ Rajkiya Engineering College, Ambedkar Nagar
 Currently in 3rd Year
 
 ## 🚀 Projects
-- Civil Engineering Academic Projects
-- GIS Mapping using QGIS
-- Building Planning and Drawing
+## 🚀 Projects
 
+### 1. GIS Mapping using QGIS
+- Exploring GIS tools and geographical mapping.
+- Learning vector and raster data handling.
+
+### 2. Building Planning & Drawing
+- Academic project related to building planning.
+- Learning basic building layouts and drawings.
+
+### 3. Civil Engineering Academic Projects
+- Working on practical civil engineering assignments.
+- Exploring surveying and construction techniques.
 ## 📫 Connect With Me
 - GitHub: https://github.com/rahul-civil
 
